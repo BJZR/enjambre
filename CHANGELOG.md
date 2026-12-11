@@ -8,6 +8,7 @@ Primera versión pública.
 - Cada agente con proveedor, modelo, clave API, URL base, prompt, temperatura y máximo de tokens propios.
 - Catálogo integrado de 489 modelos de 14 proveedores, con 59 modelos gratuitos de OpenCode y 16 de OpenRouter.
 - Chat con streaming SSE, razonamiento visible, Markdown, contador de tokens y botón de parada.
+- Anthropic con su API nativa (`/v1/messages`), además del protocolo compatible con OpenAI.
 - Bucle de agente con hasta 8 rondas de herramientas.
 - Herramientas: archivos, HTTP, búsqueda web, portapapeles, notificaciones, apps, enlaces, compartir y shell sin root.
 - Servidores MCP por agente mediante Streamable HTTP.

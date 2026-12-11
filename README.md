@@ -29,8 +29,8 @@ No es otro cliente de chat. Es un **gestor de agentes**: cada agente es una enti
 
 | Versión | Android | Tamaño | Enlace |
 | --- | --- | --- | --- |
-| **Compatible** (recomendada) | 6.0+ (API 23) | 797 KB | [`enjambre-1.0.0-compatible.apk`](https://bjzr.github.io/enjambre/download/enjambre-1.0.0-compatible.apk) |
-| **Universal** | 8.0+ (API 26) | 793 KB | [`enjambre-1.0.0-universal.apk`](https://bjzr.github.io/enjambre/download/enjambre-1.0.0-universal.apk) |
+| **Compatible** (recomendada) | 6.0+ (API 23) | 801 KB | [`enjambre-1.0.0-compatible.apk`](https://bjzr.github.io/enjambre/download/enjambre-1.0.0-compatible.apk) |
+| **Universal** | 8.0+ (API 26) | 801 KB | [`enjambre-1.0.0-universal.apk`](https://bjzr.github.io/enjambre/download/enjambre-1.0.0-universal.apk) |
 
 Las dos versiones son la misma app. La compatible llega a móviles más antiguos; la universal usa iconos adaptativos en Android 8+.
 
